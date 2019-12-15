@@ -1,1 +1,1 @@
-.
+Joshua-Kenneth David George Bledsaw (born July 18th, 2002), known as korskinz (core-skinz), is an American record producer, singer, and songwriter. He came up from many other artist names but has seemingly stuck with korskinz even after deleting all of his discography from early 2019, he came back with an EP under the same name. He was born in Paradise, California and was raised in Keyes, California.
